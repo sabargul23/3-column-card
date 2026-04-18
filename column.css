@@ -1,0 +1,75 @@
+@charset "utf-8";
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	background: #eaeaea;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	font-family: 'Lexend Deca', sans-serif;	
+}
+.warpper{
+	background: white;
+	padding: 80px;
+	border-radius: 12px;
+	box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+.container{
+	display: flex;
+	max-width: 900px;
+	width: 100%;
+	margin: auto;
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: 0 1px 25px rgba(0,0,0,0.1);
+}
+.card{
+	flex: 1;
+	padding: 40px;
+	color: white;
+}
+.sedan{
+	background: hsl(31, 77% , 52%)
+}
+.suv{
+	background: hsl(184 , 100% , 22%)		
+}
+.luxury{
+	background: hsl(179, 100%,13%)
+}
+.card img{
+	margin-bottom: 25px;
+}
+.card h2{
+	font-family: 'Big Shoulders Display', curisive;
+	font-size: 30px;
+	margin-bottom: 20px;
+}
+.card p{
+	font-size: 15px;
+	line-height: 1.6;
+	margin-bottom: 30px;
+	color: rgba(255,255,255,0.75);
+}
+.card a{
+	text-decoration: none;
+	background: white;
+	padding: 12px 25px;
+	border-radius: 25px;
+	display: inline-block;
+	font-size: 14px;
+	transition: 0.3s;
+}
+.sedan a { color: hsl(31,77%,52%);}
+.suv a { color: hsl(184,100%,22%);}
+.luxury a { color: hsl(179,100%,13%);}
+
+.card a:hover{
+	background: transparent;
+	color: white;
+	border: 1px solid white;
+}
